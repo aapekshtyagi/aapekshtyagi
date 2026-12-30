@@ -28,13 +28,6 @@ I turn messy, manual sales reporting into simple tools people actually use — a
 - Bringing enterprise LLMs safely into sales analytics (Q&A in local languages, daily AI briefs, early-warning scores)
 - Moving desktop bots to always-on servers
 
-## 📊 GitHub stats
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=aapekshtyagi&show_icons=true&theme=tokyonight&hide_border=true" height="165">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aapekshtyagi&layout=compact&theme=tokyonight&hide_border=true" height="165">
-</div>
-
 ## 🤝 Let's connect
 
 Open to conversations about sales analytics, automation and practical AI. ⭐ Star a repo if it gave you an idea!
