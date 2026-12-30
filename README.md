@@ -30,4 +30,6 @@ I turn messy, manual sales reporting into simple tools people actually use — a
 
 ## 🤝 Let's connect
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aapeksh_Tyagi-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aapekshtyagi)
+
 Open to conversations about sales analytics, automation and practical AI. ⭐ Star a repo if it gave you an idea!
